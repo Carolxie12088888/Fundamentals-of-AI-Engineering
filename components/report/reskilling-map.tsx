@@ -109,16 +109,6 @@ const categories: {
     entries: [
       {
         declining: {
-          title: "Copywriter / Underwriter",
-          badge: "-98% postings",
-        },
-        emerging: {
-          title: "Data Annotator / AI Trainer",
-          skills: ["RLHF", "Prompt Engineering"],
-        },
-      },
-      {
-        declining: {
           title: "Bookkeeper / Accountant",
           badge: "Significant decline",
         },
