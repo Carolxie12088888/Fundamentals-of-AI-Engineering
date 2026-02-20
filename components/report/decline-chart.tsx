@@ -3,7 +3,6 @@
 import { useInView } from "@/hooks/use-in-view"
 
 const bars = [
-  { label: "Copywriter / Underwriter", pct: 98 },
   { label: "Full Stack Developer", pct: 70 },
   { label: "IT Project Manager", pct: 63 },
   { label: "Cloud Engineer", pct: 63 },
