@@ -158,7 +158,7 @@ function MapRow({
   return (
     <div
       ref={ref}
-      className="grid grid-cols-1 md:grid-cols-[1fr_40px_1fr] items-stretch gap-0 md:gap-0 mb-3"
+      className="grid grid-cols-1 md:grid-cols-[1fr_56px_1fr] items-stretch gap-0 md:gap-0 mb-3"
       style={{
         opacity: isVisible ? 1 : 0,
         transform: isVisible ? "translateY(0)" : "translateY(12px)",
@@ -196,28 +196,34 @@ function MapRow({
         </div>
       </div>
 
-      {/* Arrow connector */}
-      <div className="hidden md:flex items-center justify-center">
-        <div className="flex flex-col items-center gap-0.5">
-          <ArrowRight className="w-4 h-4 text-muted-foreground/50" />
+      {/* Arrow connector — desktop */}
+      <div className="hidden md:flex items-center justify-center relative">
+        {/* Dashed line behind */}
+        <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 border-t border-dashed border-accent2/30" />
+        {/* Arrow pill */}
+        <div className="relative z-[1] flex items-center justify-center w-8 h-8 rounded-full bg-accent2/10 border border-accent2/30">
+          <ArrowRight className="w-4 h-4 text-accent2" />
         </div>
       </div>
-      <div className="flex md:hidden items-center justify-center py-1">
-        <svg
-          width="12"
-          height="12"
-          viewBox="0 0 12 12"
-          fill="none"
-          className="text-muted-foreground/50 rotate-90"
-        >
-          <path
-            d="M2.5 6h7M6.5 3l3 3-3 3"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
+      {/* Arrow connector — mobile */}
+      <div className="flex md:hidden items-center justify-center py-1.5">
+        <div className="flex items-center justify-center w-7 h-7 rounded-full bg-accent2/10 border border-accent2/30">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 12 12"
+            fill="none"
+            className="text-accent2 rotate-90"
+          >
+            <path
+              d="M2.5 6h7M6.5 3l3 3-3 3"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </div>
       </div>
 
       {/* Emerging card */}
